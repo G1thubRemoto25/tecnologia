@@ -204,13 +204,14 @@ bash
 php artisan test --filter Collaborator
 
 # Paquete 2: Contratos
-php artisan test --filter Contract
+php artisan test --filter ContractModelTest
 
 # Paquete 3: Prórrogas
 php artisan test --filter Extension
 
 # Paquete 4: Terminaciones
 php artisan test --filter ContractTerminationTest
+
 Resultados de las pruebas
 Paquete 1 - Colaboradores:
 
